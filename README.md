@@ -1,18 +1,12 @@
 # plugin
 
-My Claude Code plugins.
-
-| Plugin | For |
-|---|---|
-| `job` | My job. |
-| `daily` | Daily coding in my own projects, such as phantom. |
+My Claude Code plugin.
 
 ## Install
 
 ```
 /plugin marketplace add connortessaro/plugin
-/plugin install job@connortessaro
-/plugin install daily@connortessaro
+/plugin install plugin@connortessaro
 ```
 
-Commands start with the plugin name, such as `/daily:<skill>`.
+Commands start with the plugin name, such as `/plugin:<skill>`.

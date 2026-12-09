@@ -1,7 +1,7 @@
 {
-  "name": "job",
+  "name": "plugin",
   "version": "0.1.0",
-  "description": "Skills for my job.",
+  "description": "Connor's Claude Code plugin.",
   "author": {
     "name": "Connor Tessaro"
   }
