@@ -4,18 +4,13 @@
     "name": "Connor Tessaro"
   },
   "metadata": {
-    "description": "Connor's Claude Code plugins: job for work, daily for my own projects."
+    "description": "Connor's Claude Code plugin."
   },
   "plugins": [
     {
-      "name": "job",
-      "source": "./job",
-      "description": "Skills for my job."
-    },
-    {
-      "name": "daily",
-      "source": "./daily",
-      "description": "Skills for daily coding in my own projects, such as phantom."
+      "name": "plugin",
+      "source": "./",
+      "description": "Connor's Claude Code plugin."
     }
   ]
 }
