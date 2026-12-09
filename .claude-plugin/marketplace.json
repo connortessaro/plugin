@@ -1,0 +1,21 @@
+{
+  "name": "connortessaro",
+  "owner": {
+    "name": "Connor Tessaro"
+  },
+  "metadata": {
+    "description": "Connor's Claude Code plugins: job for work, daily for my own projects."
+  },
+  "plugins": [
+    {
+      "name": "job",
+      "source": "./job",
+      "description": "Skills for my job."
+    },
+    {
+      "name": "daily",
+      "source": "./daily",
+      "description": "Skills for daily coding in my own projects, such as phantom."
+    }
+  ]
+}
